@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Committed to Code</title>
+    <meta name="description" content="Functional code for the public domain." />
+    <!-- use github avatar as favicon -->
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/220646470" />
+
+    <style>
+      /* import fonts */
+      @import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap");
+
+      /* apply default font */
+      body {
+        font-family: "Libertinus Mono", monospace;
+      }
+
+      /* default body margin */
+      body {
+        margin: 10px;
+      }
+
+      /* first h1 shouldn't have top margin */
+      h1:first-of-type {
+        margin-top: 0;
+      }
+
+      /* for the dark users */
+      @media (prefers-color-scheme: dark) {
+        html {
+          background-color: black;
+          color: white;
+        }
+      }
+
+      /* style header subtext */
+      h1 span {
+        display: block;
+        font-size: 1em;
+        color: gray;
+      }
+    </style>
+  </head>
+  <body></body>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel" data-type="module">
+    import React from "https://esm.sh/react@19.2.4";
+    import ReactDOM from "https://esm.sh/react-dom@19.2.4/client";
+
+    ReactDOM.createRoot(document.body).render(
+      <>
+        <h1>
+          Committed to Code: <span>Functional code for the public domain.</span>
+        </h1>
+
+        <p>A collaborative effort to provide free and unlicensed open-source software with a focus on maintaintability and longevity to the public domain.</p>
+      </>,
+    );
+  </script>
+</html>
